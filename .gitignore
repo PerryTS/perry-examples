@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+*.o
+*.log
+.env
+.env.local
+.DS_Store
+__perry_js_bundle.js
+config
